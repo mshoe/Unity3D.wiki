@@ -4,11 +4,11 @@
 --button: Quit
 --Shows the final timer
 
--Pause Menu
+-Pause Menu:
 --button: Play Again
 --button: Quit
 
--Main Menu
+-Main Menu:
 --button: Start Game
 --button: Quit Game
 --button: Credits
