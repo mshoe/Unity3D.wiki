@@ -4,6 +4,10 @@
 --button: Quit
 --Shows the final timer
 
+-Lose Screen:
+--button: Play Again
+--button: Quit
+
 -Pause Menu:
 --button: Play Again
 --button: Quit
