@@ -1,4 +1,4 @@
--Win Screen:
+**Win Screen:**
 
 --button: Next Level
 
@@ -9,21 +9,21 @@
 --Shows the final timer
 
 
--Lose Screen:
+**Lose Screen:**
 
 --button: Play Again
 
 --button: Quit
 
 
--Pause Menu:
+**Pause Menu:**
 
 --button: Play Again
 
 --button: Quit
 
 
--Main Menu:
+**Main Menu:**
 
 --button: Start Game
 
@@ -32,6 +32,6 @@
 --button: Credits
 
 
--More Levels
+**More Levels**
 
--Switch! Balls run away from you
+**Switch! Balls run away from you**
